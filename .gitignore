@@ -1,0 +1,9 @@
+data/raw/
+data/chunks.jsonl
+data/embeddings.npy
+data/embeddings.json
+.env
+.streamlit/secrets.toml
+__pycache__/
+.venv/
+.pytest_cache/
