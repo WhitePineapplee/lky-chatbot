@@ -8,7 +8,7 @@ citations to the speeches it used. It is an AI simulation, not Lee Kuan Yew, and
 
 | | |
 |---|---|
-| App (Streamlit) | `streamlit run app.py` · deployed demo: _add your Streamlit Cloud link here, if deployed_ |
+| App (Streamlit) | `streamlit run app.py` · deployed demo: https://lky-chatbot-alexis.streamlit.app/ |
 | Code | [`lkybot/`](lkybot) (about 750 lines of Python, no LLM framework) |
 | Evaluation | [`eval/`](eval): 24 questions, [`report.md`](eval/report.md), [`transcripts.md`](eval/transcripts.md) |
 | Tests | [`tests/`](tests): 32 offline tests (`pytest`), no API key needed |
